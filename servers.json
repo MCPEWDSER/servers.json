@@ -1,0 +1,16 @@
+[
+    {
+        "online": "50",
+        "maxonline": "100",
+        "color": "FF0000",
+        "x2": "true",
+        "key": "1424",
+        "name": "YAROSLAVL",
+        "firstname": "YAROSLAVL",
+        "secondname": "",
+        "url": "yaroslavl.blackrussia.online",
+        "ip": "185.207.214.14",
+        "port": "5845"
+
+    }
+]
